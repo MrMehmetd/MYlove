@@ -5,6 +5,7 @@ const container = document.querySelector('.container');
 
 // Placeholder quotes array - User will provide 80 sentences later
 // I'm initializing it with some empty strings or generic love phrases for testing
+// 18 words * 3 repeats = 54 total words (approx based on user count)
 const baseQuotes = [
     "seni seviyorum",
     "Seni çooook seviyoruuum",
@@ -19,10 +20,12 @@ const baseQuotes = [
     "Seni çok seviyor bu eşekk",
     "kışımı bahara döndürenimm",
     "güzelimm",
-    "Papatyamm"
+    "Papatyamm",
+    "seni koocaaamaaan seviyoruum",
+    "😘",
+    "😍",
+    "🙃"
 ];
-
-// 14 words * 3 repeats = 42 total words
 let masterQuoteList = [];
 for (let i = 0; i < 3; i++) {
     masterQuoteList = masterQuoteList.concat(baseQuotes);
