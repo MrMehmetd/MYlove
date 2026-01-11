@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Sevgim</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a premium look -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <div class="container">
+        <!-- Floating audio status/controls (minimalist) -->
+        <div class="audio-control" id="audioControl">
+            <span class="music-note">🎵</span>
+            <span id="musicStatus">Müziği Başlatmak İçin Kalbe Dokun</span>
+        </div>
+
+        <div class="heart-container">
+            <div class="heart" id="heartBtn">
+                <svg viewBox="0 0 32 29.6" class="heart-svg">
+                    <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-11.8,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                </svg>
+            </div>
+            <div class="glow"></div>
+        </div>
+        
+        <div class="click-hint">Kalbe Dokun </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="Love Story (Fast Piano Ver.)(_Lxs12mGDtZM_).m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
